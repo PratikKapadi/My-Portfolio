@@ -449,3 +449,18 @@ footer p {
   transform: translateY(-6px) scale(1.1);
   background: #ffcd39;
 }
+
+.skill-icon-text {
+  font-size: 38px;
+  line-height: 50px;
+  margin-bottom: 0;
+}
+
+.skill-img .img {
+  min-height: 105px;
+  transition: transform 0.25s ease;
+}
+
+.skill-img .img:hover {
+  transform: translateY(-4px);
+}
