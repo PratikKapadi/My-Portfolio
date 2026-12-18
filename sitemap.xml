@@ -1,8 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://pratikkapadi.github.io/My-Portfolio/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pratikkapadi.github.io/My-Portfolio/images/profile-pic%20(7).png</image:loc>
+      <image:title>Pratik Kapadi - React Native and Full-Stack App Developer</image:title>
+      <image:caption>Profile photo of Pratik Kapadi, React Native and Full-Stack Developer in Pune</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pratikkapadi.github.io/My-Portfolio/images/project-5.png</image:loc>
+      <image:title>BikeBook - React Bike Booking App</image:title>
+      <image:caption>BikeBook React and Bootstrap web application built by Pratik Kapadi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pratikkapadi.github.io/My-Portfolio/images/project-4.png</image:loc>
+      <image:title>TextUtils - React Text Utility App</image:title>
+      <image:caption>TextUtils React and Bootstrap web application built by Pratik Kapadi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pratikkapadi.github.io/My-Portfolio/images/project-2.png</image:loc>
+      <image:title>E-Prescription - Full-Stack Web Application</image:title>
+      <image:caption>E-Prescription system built with Node.js and MySQL by Pratik Kapadi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pratikkapadi.github.io/My-Portfolio/images/project-3.png</image:loc>
+      <image:title>Travel Expenses Tracker - Node.js and MySQL App</image:title>
+      <image:caption>Travel Expenses Tracker web application built by Pratik Kapadi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pratikkapadi.github.io/My-Portfolio/images/project-1.png</image:loc>
+      <image:title>Parking Allocation - PHP and MySQL System</image:title>
+      <image:caption>Parking Allocation management system built by Pratik Kapadi</image:caption>
+    </image:image>
   </url>
 </urlset>

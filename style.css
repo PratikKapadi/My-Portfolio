@@ -37,12 +37,13 @@ body {
   color: #a7a5a5;
 } */
 
-.custom-navbar span:hover {
+.custom-navbar .navbar-brand:hover {
   color: #a7a5a5;
 }
 
-.custom-navbar span {
+.custom-navbar .navbar-brand {
   color: #ffffff;
+  text-decoration: none;
 }
 
 .custom-navbar .icon {
@@ -165,6 +166,7 @@ body {
 }
 
 .card-hover img {
+  height: auto;
   transition: transform 0.3s ease;
 }
 
@@ -323,10 +325,12 @@ body {
   border: 2px solid #fff;
 }
 
-.box-edu h4 {
+.box-edu .edu-date {
   position: relative;
   color: #f5cf84;
   font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
 }
 
 .box-edu h3 {
